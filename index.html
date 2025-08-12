@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maison Trio - Coiffeur • Restaurant • Couture</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" id="mainNav">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#accueil">
+          <i class="fas fa-star text-warning me-2"></i>Maison Trio
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#coiffeur">
+                <i class="fas fa-cut me-1"></i>Coiffeur
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#restaurant">
+                <i class="fas fa-utensils me-1"></i>Restaurant
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#couture">
+                <i class="fas fa-needle me-1"></i>Couture
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">
+                <i class="fas fa-phone me-1"></i>Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="hero-section">
+      <div class="container h-100">
+        <div class="row h-100 align-items-center">
+          <div class="col-lg-8">
+            <h1 class="display-4 fw-bold text-white mb-4 animate-fade-in">
+              Trois univers, une maison
+            </h1>
+            <p class="lead text-white mb-5 animate-fade-in">
+              Découvrez notre salon de coiffure, notre restaurant et notre
+              atelier de couture réunis sur une vitrine moderne et élégante.
+            </p>
+            <div class="animate-fade-in">
+              <a href="#coiffeur" class="btn btn-light btn-lg me-3 mb-2">
+                <i class="fas fa-cut me-2"></i>Découvrir le salon
+              </a>
+              <a
+                href="#restaurant"
+                class="btn btn-outline-light btn-lg me-3 mb-2"
+              >
+                <i class="fas fa-utensils me-2"></i>Voir le restaurant
+              </a>
+              <a href="#couture" class="btn btn-outline-light btn-lg mb-2">
+                <i class="fas fa-needle me-2"></i>Atelier couture
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <a href="#coiffeur" class="text-white">
+          <i class="fas fa-chevron-down fa-2x"></i>
+        </a>
+      </div>
+    </section>
+
+    <!-- Section Coiffeur -->
+    <section id="coiffeur" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4">
+            <div class="section-header mb-4">
+              <h2 class="section-title">
+                <i class="fas fa-cut text-primary me-3"></i>Salon de Coiffure
+              </h2>
+              <p class="text-muted">
+                Professionnels qualifiés pour tous vos besoins capillaires
+              </p>
+            </div>
+
+            <div class="services-list mb-4">
+              <div class="service-item">
+                <i class="fas fa-check-circle text-success me-2"></i>
+                <span>Coupe et brushing</span>
+              </div>
+              <div class="service-item">
+                <i class="fas fa-check-circle text-success me-2"></i>
+                <span>Coloration et mèches</span>
+              </div>
+              <div class="service-item">
+                <i class="fas fa-check-circle text-success me-2"></i>
+                <span>Soins et traitements</span>
+              </div>
+              <div class="service-item">
+                <i class="fas fa-check-circle text-success me-2"></i>
+                <span>Extensions et postiches</span>
+              </div>
+            </div>
+
+            <div class="hours-info mb-4">
+              <h5>
+                <i class="fas fa-clock text-primary me-2"></i>Horaires
+                d'ouverture
+              </h5>
+              <p class="mb-1">Lundi - Samedi : 9h00 - 19h00</p>
+              <p class="mb-3">Dimanche : Fermé</p>
+            </div>
+
+            <button
+              class="btn btn-primary btn-lg"
+              data-bs-toggle="modal"
+              data-bs-target="#coiffeurModal"
+            >
+              <i class="fas fa-calendar-check me-2"></i>Prendre rendez-vous
+            </button>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <img
+                  src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&h=400&fit=crop"
+                  alt="Coiffure 1"
+                  class="img-fluid rounded shadow-sm"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://images.unsplash.com/photo-1595475207225-428b62bda831?w=500&h=400&fit=crop"
+                  alt="Coiffure 2"
+                  class="img-fluid rounded shadow-sm"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://images.unsplash.com/photo-1510227272981-87123e259b17?w=500&h=400&fit=crop"
+                  alt="Coiffure 3"
+                  class="img-fluid rounded shadow-sm"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&h=400&fit=crop"
+                  alt="Coiffure 4"
+                  class="img-fluid rounded shadow-sm"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Restaurant -->
+    <section id="restaurant" class="section-padding bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4">
+            <img
+              src="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=600&h=400&fit=crop"
+              alt="Restaurant"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+
+          <div class="col-lg-6">
+            <div class="section-header mb-4">
+              <h2 class="section-title">
+                <i class="fas fa-utensils text-danger me-3"></i>Restaurant
+              </h2>
+              <p class="text-muted">
+                Cuisine traditionnelle et moderne dans un cadre chaleureux
+              </p>
+            </div>
+
+            <div class="row mb-4">
+              <div class="col-md-6 mb-3">
+                <div class="feature-card">
+                  <i class="fas fa-fire text-danger fa-2x mb-3"></i>
+                  <h5>Plats populaires</h5>
+                  <ul class="list-unstyled">
+                    <li>• Brochettes grillées</li>
+                    <li>• Riz parfumé aux épices</li>
+                    <li>• Soupe du jour</li>
+                    <li>• Pizza</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="col-md-6 mb-3">
+                <div class="feature-card">
+                  <i class="fas fa-leaf text-success fa-2x mb-3"></i>
+                  <h5>Options végétariennes</h5>
+                  <p>
+                    Des recettes savoureuses et équilibrées, préparées à la
+                    demande.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="location-info mb-4">
+              <h5>
+                <i class="fas fa-map-marker-alt text-danger me-2"></i>Adresse
+              </h5>
+              <p>12 Rue des Délices, 75 Dakar</p>
+            </div>
+
+            <div class="d-flex flex-wrap gap-2">
+              <button
+                class="btn btn-danger btn-lg"
+                data-bs-toggle="modal"
+                data-bs-target="#restaurantModal"
+              >
+                <i class="fas fa-calendar-check me-2"></i>Réserver une table
+              </button>
+              <a href="782237222" class="btn btn-outline-danger btn-lg">
+                <i class="fas fa-phone me-2"></i>Commander par téléphone
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Couture -->
+    <section id="couture" class="section-padding">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-5 mb-4">
+            <div class="section-header mb-4">
+              <h2 class="section-title">
+                <i class="fas fa-needle text-purple me-3"></i>Atelier de Couture
+              </h2>
+              <p class="text-muted">
+                Créations sur-mesure et retouches professionnelles
+              </p>
+            </div>
+
+            <div class="row g-3 mb-4">
+              <div class="col-6">
+                <img
+                  src="https://images.unsplash.com/photo-1588359348347-9bc6cbbb689e?w=400&h=300&fit=crop"
+                  alt="Couture 1"
+                  class="img-fluid rounded shadow-sm"
+                />
+              </div>
+              <div class="col-6">
+                <img
+                  src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop"
+                  alt="Couture 2"
+                  class="img-fluid rounded shadow-sm"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-form-card">
+              <h4 class="mb-4">
+                <i class="fas fa-envelope text-purple me-2"></i>Demande de
+                création personnalisée
+              </h4>
+
+              <form id="coutureForm">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Nom complet *</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      name="name"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Téléphone *</label>
+                    <input
+                      type="tel"
+                      class="form-control"
+                      name="phone"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Email *</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      name="email"
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Type de création</label>
+                    <select class="form-select" name="type">
+                      <option value="robe">Robe</option>
+                      <option value="boubou">Boubou</option>
+                      <option value="costume">Costume</option>
+                      <option value="retouche">Retouche</option>
+                    </select>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Détails de votre demande *</label>
+                    <textarea
+                      class="form-control"
+                      rows="4"
+                      name="message"
+                      placeholder="Décrivez vos besoins, tissus souhaités, couleurs, mensurations..."
+                      required
+                    ></textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-purple btn-lg me-3">
+                      <i class="fas fa-paper-plane me-2"></i>Envoyer la demande
+                    </button>
+                    <button
+                      type="button"
+                      class="btn btn-outline-purple btn-lg"
+                      id="downloadGuide"
+                    >
+                      <i class="fas fa-download me-2"></i>Guide des mensurations
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section-padding bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4">
+            <div class="section-header mb-4">
+              <h2 class="section-title">Nous contacter</h2>
+              <p class="text-muted">
+                Une question ? Un devis ? Nous sommes à votre écoute.
+              </p>
+            </div>
+
+            <div class="contact-info">
+              <div class="contact-item mb-3">
+                <i class="fas fa-phone text-primary me-3"></i>
+                <a href="tel:+33123456789" class="text-decoration-none"
+                  >+221 78 223 72 22</a
+                >
+              </div>
+              <div class="contact-item mb-3">
+                <i class="fas fa-envelope text-primary me-3"></i>
+                <a href="https://www.gmail.com " class="text-decoration-none"
+                  >mbodjihamedineyakya@mail.com</a
+                >
+              </div>
+              <div class="contact-item mb-3">
+                <i class="fab fa-whatsapp text-success me-3"></i>
+                <a
+                  href="https://wa.me/782237222"
+                  target="_blank"
+                  class="text-decoration-none"
+                  >WhatsApp</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <img
+              src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&h=400&fit=crop"
+              alt="Contact"
+              class="img-fluid rounded shadow"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <p class="mb-0">
+              &copy; <span id="currentYear"></span> Maison Trio. Tous droits
+              réservés.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <div class="social-links">
+              <a
+                href="https://www.facebook.com"
+                class="me-3 text-decoration-none"
+              >
+                <i class="fab fa-facebook fa-lg"></i>
+              </a>
+              <a
+                href="https://www.tiktok.com"
+                class="me-3 text-decoration-none"
+              >
+                <i class="fab fa-tiktok fa-lg"></i>
+              </a>
+              <a
+                href="https://wa.me/782237222"
+                target="_blank"
+                class="text-decoration-none"
+              >
+                <i class="fab fa-whatsapp fa-lg"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal Coiffeur -->
+    <div class="modal fade" id="coiffeurModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">
+              <i class="fas fa-calendar-check text-primary me-2"></i>Prendre
+              rendez-vous
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form id="coiffeurForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Nom *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="name"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Téléphone *</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    name="phone"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Prestation</label>
+                  <select class="form-select" name="service">
+                    <option value="coupe">Coupe</option>
+                    <option value="coloration">Coloration</option>
+                    <option value="soin">Soin</option>
+                  </select>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Date souhaitée</label>
+                  <input type="date" class="form-control" name="date" />
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary w-100">
+                    Envoyer la demande
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Restaurant -->
+    <div class="modal fade" id="restaurantModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">
+              <i class="fas fa-calendar-check text-danger me-2"></i>Réserver une
+              table
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form id="restaurantForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Nom *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="name"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Téléphone *</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    name="phone"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Nombre de personnes</label>
+                  <input
+                    type="number"
+                    class="form-control"
+                    name="guests"
+                    min="1"
+                    max="12"
+                    value="2"
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Date et heure</label>
+                  <input
+                    type="datetime-local"
+                    class="form-control"
+                    name="datetime"
+                  />
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-danger w-100">
+                    Réserver
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal Admin -->
+    <div class="modal fade" id="adminModal" tabindex="-1">
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">
+              <i class="fas fa-user-shield text-primary me-2"></i>Connexion
+              Administrateur
+            </h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form id="adminForm">
+              <div class="row g-3">
+                <div class="col-12">
+                  <label class="form-label">Nom d'utilisateur *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    name="username"
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Mot de passe *</label>
+                  <input
+                    type="password"
+                    class="form-control"
+                    name="password"
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary w-100">
+                    <i class="fas fa-sign-in-alt me-2"></i>Se connecter
+                  </button>
+                </div>
+              </div>
+            </form>
+
+            <!-- Section des demandes (visible après connexion) -->
+            <div id="adminDashboard" class="mt-4" style="display: none">
+              <hr />
+              <h6 class="mb-3">
+                <i class="fas fa-list me-2"></i>Demandes reçues
+              </h6>
+
+              <!-- Onglets pour les différents types de demandes -->
+              <ul class="nav nav-tabs" id="adminTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link active"
+                    id="coiffeur-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#coiffeur-demands"
+                    type="button"
+                    role="tab"
+                  >
+                    <i class="fas fa-cut me-1"></i>Coiffeur
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="restaurant-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#restaurant-demands"
+                    type="button"
+                    role="tab"
+                  >
+                    <i class="fas fa-utensils me-1"></i>Restaurant
+                  </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                  <button
+                    class="nav-link"
+                    id="couture-tab"
+                    data-bs-toggle="tab"
+                    data-bs-target="#couture-demands"
+                    type="button"
+                    role="tab"
+                  >
+                    <i class="fas fa-needle me-1"></i>Couture
+                  </button>
+                </li>
+              </ul>
+
+              <div class="tab-content mt-3" id="adminTabContent">
+                <div
+                  class="tab-pane fade show active"
+                  id="coiffeur-demands"
+                  role="tabpanel"
+                >
+                  <div class="demand-list" id="coiffeurDemands">
+                    <p class="text-muted">
+                      Aucune demande de coiffeur pour le moment.
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="tab-pane fade"
+                  id="restaurant-demands"
+                  role="tabpanel"
+                >
+                  <div class="demand-list" id="restaurantDemands">
+                    <p class="text-muted">
+                      Aucune réservation de restaurant pour le moment.
+                    </p>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="couture-demands" role="tabpanel">
+                  <div class="demand-list" id="coutureDemands">
+                    <p class="text-muted">
+                      Aucune demande de couture pour le moment.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
